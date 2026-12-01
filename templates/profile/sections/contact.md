@@ -1,6 +1,5 @@
 ## Open To
 
-- AI/LLM engineering roles (senior / staff level)
 - Technical collaborations on LLM tooling and orchestration
 - Speaking and writing about production AI systems
 
